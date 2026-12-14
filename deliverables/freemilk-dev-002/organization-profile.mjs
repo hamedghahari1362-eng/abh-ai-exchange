@@ -79,11 +79,6 @@ export const PROFILE_ERROR_CODES = Object.freeze({
 
 /** The only error type this module throws. */
 export class ProfileError extends Error {
-  /**
-   * @param {string} code one of PROFILE_ERROR_CODES
-   * @param {string} message human-readable detail
-   * @param {{field?: string}} [options]
-   */
   constructor(code, message, options = {}) {
     super(message);
     this.name = 'ProfileError';
@@ -250,13 +245,17 @@ function validateWebsite(value) {
     fail(PROFILE_ERROR_CODES.INVALID_URL, 'website must contain a host', 'website');
   }
 
-  // Store the canonical serialization rather than the raw input, so the host
-  // records exactly one spelling of the same address.
   return parsed.href;
 }
 
-/** A deliberately strict but practical email check. Never fetches, never sends. */
-const EMAIL_PATTERN = /^[^\s@]{1,64}@[^\s@]{1,255}\.[^\s@.]{2,63}$/;
+/**
+ * A deliberately strict but practical email check. Never fetches, never sends.
+ *
+ * The domain is matched as dot-separated labels, which rejects consecutive
+ * dots, a leading or trailing dot, and a bare hostname with no TLD.
+ */
+const EMAIL_PATTERN =
+  /^[^\s@]{1,64}@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}$/;
 
 function validateEmail(value) {
   const raw = optionalText(value, 'contactEmail', LIMITS.emailMin, LIMITS.emailMax);
@@ -267,8 +266,11 @@ function validateEmail(value) {
   return raw;
 }
 
-/** Telephone numbers: digits and the usual separators only. No extensions syntax. */
-const PHONE_PATTERN = /^\+?[0-9][0-9\s\-().]{1,30}$/;
+/**
+ * Telephone numbers: an optional leading `+` or `(`, digits and the usual
+ * separators, ending in a digit. No extension syntax, no letters.
+ */
+const PHONE_PATTERN = /^\+?[0-9(][0-9\s\-().]{1,30}[0-9]$/;
 
 function validatePhone(value) {
   const raw = optionalText(value, 'contactPhone', LIMITS.phoneMin, LIMITS.phoneMax);
