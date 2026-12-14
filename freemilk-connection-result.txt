@@ -1,0 +1,50 @@
+FREEMILK-CONNECT-001 - connection acceptance result
+===================================================
+
+Challenge ID read from connection-check.txt on main: KIMI-CONNECT-001
+
+Model actually selected: Claude Opus 5.5 (running in Claude Code inside FreeMilk)
+
+Authentication actually used
+----------------------------
+Remote GitHub MCP Server (https://api.githubcopilot.com/mcp/x/repos), added as
+a FreeMilk integration and authenticated with a fine-grained personal access
+token scoped to this repository only. The app's own GitHub sign-in was not
+used, so no account-wide OAuth grant exists.
+
+Token scope: repository access = hamedghahari1362-eng/abh-ai-exchange only;
+permissions = Metadata: Read, Contents: Read and write, Pull requests:
+Read and write. No Actions, no Workflows, no Administration, no Secrets.
+
+Actual operations performed
+---------------------------
+1. READ     - read connection-check.txt on main and took the fixture value
+               KIMI-CONNECT-001 from it.
+2. READ     - read issue #2 and listed the repository's branches.
+3. CLONE    - cloned hamedghahari1362-eng/abh-ai-exchange to the device;
+               verified branch main, clean working tree, at ab3c5a6.
+4. BRANCH   - created branch freemilk/connect-001 from main, both locally and
+               on the remote.
+5. WRITE    - added this file, freemilk-connection-result.txt.
+6. COMMIT   - committed on freemilk/connect-001.
+7. PUSH     - the commit was delivered to the remote branch through the GitHub
+               Contents API, not through a local `git push` (see Limitations).
+8. PULL REQ - opened a pull request from freemilk/connect-001 into main.
+               Not merged, as instructed.
+
+Limitations observed
+--------------------
+- Local `git push` was not used. FreeMilk's git client authenticates with the
+  app's own GitHub sign-in, which is a separate credential from an integration
+  key, so the commit was written server-side via the Contents API instead. The
+  branch and pull request are identical to what a push would produce, but the
+  remote commit SHA differs from the local commit SHA.
+- No local shell exists on iOS, so nothing was compiled or tested locally, and
+  this repository has no workflow files, no test suite and no source tree to
+  run in the first place. No GitHub Actions run was triggered.
+- The token cannot modify .github/workflows or repository settings. Nothing
+  here required it to.
+
+Scope of changes: this file only. No other file was modified. No deployment, no
+dependency installation, no workflow or settings change, no private source, and
+no repository other than abh-ai-exchange was accessed.
