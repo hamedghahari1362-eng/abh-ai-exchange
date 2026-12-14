@@ -1,0 +1,3 @@
+ABH Exchange connectivity fixture
+Challenge: KIMI-CONNECT-001
+This is synthetic data. No private source or credentials.
