@@ -19,8 +19,9 @@
 | Manus | تعلیق حساب؛ اعتراض ارسال و تأیید دریافت مشاهده شد | انتظار پاسخ رسمی؛ پایلوت اجرا نشده |
 | Google Antigravity | خطای عدم دسترسی در کشور/منطقه در اپ مشاهده شد | بدون اقدام برای دور زدن محدودیت؛ وضعیت فعلاً مسدود |
 | Google AI Studio | شاخه و ایشوی اتصال تاریخی وجود دارند؛ بازآزمون اتصال جاری انجام نشده | بررسی شواهد موجود |
-| Grok / Gemini / Claude / Kimi / Hark | کاربر استفاده قبلی از چت/کدنویسی گزارش کرده؛ مسیر یکپارچه مستقیم فعلی تأیید نشده | فقط در صورت اتصال بومی و مجاز و بدون هزینه جدید |
+| Grok / Gemini / Claude / Kimi | کاربر استفاده قبلی از چت/کدنویسی گزارش کرده؛ مسیر یکپارچه مستقیم فعلی تأیید نشده | فقط در صورت اتصال بومی و مجاز و بدون هزینه جدید |
 | Genspark Code | تحویل مستقیم فایل متنی در شاخه اختصاصی تأیید شد؛ کدنویسی هنوز آزمون نشده | حفظ ۱۰۰ کردیت کاربر؛ آزمون سنگین انجام نشود |
+| Hark | تحویل مستقیم فایل متنی در شاخه اختصاصی تأیید شد؛ کدنویسی هنوز در این پایلوت آزمون نشده | حفظ سهمیه فعلی |
 
 ## ۳. رجیستر شواهد پایلوت
 | Task | Issue | Base SHA | Delivery SHA | Independent verdict |
@@ -31,6 +32,7 @@
 | PILOT-004A | [#13](https://github.com/hamedghahari1362-eng/abh-ai-exchange/issues/13) | ed1bf6769b5ac642ef7116a16b04b3f6b60a264e | ندارد | آماده؛ اجرای همکاری طبق تصمیم CEO به بعد از زیرساخت موکول شد |
 | PILOT-004B | [#12](https://github.com/hamedghahari1362-eng/abh-ai-exchange/issues/12) | ed1bf6769b5ac642ef7116a16b04b3f6b60a264e | ندارد | آماده؛ اجرای همکاری طبق تصمیم CEO به بعد از زیرساخت موکول شد |
 | PILOT-005 | دستور کوتاه؛ بدون ایشو | 196b5b4fb8ff3e0af27aaf6137ae05c2f9ae0a54 | [b9085ac7ce0cfe722cfb13fe9b45209b88e48409](https://github.com/hamedghahari1362-eng/abh-ai-exchange/commit/b9085ac7ce0cfe722cfb13fe9b45209b88e48409) | یک فایل ping.txt دقیقاً منطبق؛ Git blob 9dbf45cf798aa7877bb590d1cb2f8da7773cebe9؛ آزمون اتصال فقط |
+| PILOT-006 | دستور کوتاه؛ بدون ایشو | eaf1cad28805d819ea4c5a8f946fe3d2700a7271 | [e4be0de529121da2623993d48dcdf743f04e6c06](https://github.com/hamedghahari1362-eng/abh-ai-exchange/commit/e4be0de529121da2623993d48dcdf743f04e6c06) | یک فایل ping.txt دقیقاً منطبق؛ Git blob f41ef52893a7db3752c80fded61e9cf421dfda78؛ آزمون اتصال فقط |
 
 ### هش‌های مستقل
 - FreeMilk source: `6bdf0d722948efbd8d39cc8b178f66df1b73199b146c05647e79f9c119b23029`
