@@ -4,3 +4,4 @@ PILOT-002,freebuff,orchestrate/freebuff/PILOT-002,N/A,synthetic,VERIFIED_SYNTHET
 PILOT-003,manus,orchestrate/manus/PILOT-003,N/A,synthetic,BLOCKED_ACCOUNT_SUSPENDED,,,,
 PILOT-004A,freemilk,orchestrate/freemilk/PILOT-004-implementation,N/A,synthetic,PLANNED_ON_HOLD,,,aria,
 PILOT-004B,freebuff,orchestrate/freebuff/PILOT-004-tests,N/A,synthetic,PLANNED_ON_HOLD,,,aria,
+PILOT-005,genspark,orchestrate/genspark/PILOT-005,N/A,synthetic,VERIFIED_CONNECTIVITY_ONLY,,exact one-file payload verified; no code test,aria,2026-12-24
