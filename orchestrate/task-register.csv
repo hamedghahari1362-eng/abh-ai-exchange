@@ -1,3 +1,3 @@
 task_id,provider,branch,abi_base_sha,scope,status,artifact_sha256,test_result,reviewer,receipt_utc
-PILOT-001,unassigned,,N/A,synthetic,PLANNED,,,,
+PILOT-001,freemilk,orchestrate/freemilk/PILOT-001,N/A,synthetic,READY_TO_ASSIGN,,,aria,
 PILOT-002,unassigned,,N/A,synthetic,PLANNED,,,,
