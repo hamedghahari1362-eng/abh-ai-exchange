@@ -8,3 +8,6 @@ Purpose: reuse existing exchange repo for staging authorized, isolated agent del
 - Aria independently checks scope, hashes, dependency contracts, and reproducible tests; Babak/CTO reviews architecture, security and integration. Only authorized maintainer imports reviewed changes to ABI RUN via separate PR. No direct merge, deploy, paid API, or automatic workflow execution in pilot.
 - First test: two synthetic, non-confidential output packages, verify path scope and SHA, reject changed cross-lane paths. No ABI/ABH edits. Do not equate folders, generated code or synthetic tests with real provider connectivity.
 - Do not retire or rename the existing repository until historical branches and integration dependencies are inventoried and CEO confirms the migration.
+
+## Current control status
+See [CONTROL-STATUS.md](CONTROL-STATUS.md) for verified provider access, pilot receipts and blockers.

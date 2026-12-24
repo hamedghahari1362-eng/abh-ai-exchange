@@ -1,3 +1,6 @@
 task_id,provider,branch,abi_base_sha,scope,status,artifact_sha256,test_result,reviewer,receipt_utc
-PILOT-001,freemilk,orchestrate/freemilk/PILOT-001,N/A,synthetic,READY_TO_ASSIGN,,,aria,
-PILOT-002,unassigned,,N/A,synthetic,PLANNED,,,,
+PILOT-001,freemilk,orchestrate/freemilk/PILOT-001,N/A,synthetic,VERIFIED_SYNTHETIC,6bdf0d722948efbd8d39cc8b178f66df1b73199b146c05647e79f9c119b23029,12/12 independent PASS,aria,2026-12-24
+PILOT-002,freebuff,orchestrate/freebuff/PILOT-002,N/A,synthetic,VERIFIED_SYNTHETIC,194804af4c2dd9b26651d1776e13b4e08e9c2a8c410375dd29af064106adff49,10/10 independent PASS,aria,2026-12-24
+PILOT-003,manus,orchestrate/manus/PILOT-003,N/A,synthetic,BLOCKED_ACCOUNT_SUSPENDED,,,,
+PILOT-004A,freemilk,orchestrate/freemilk/PILOT-004-implementation,N/A,synthetic,PLANNED_ON_HOLD,,,aria,
+PILOT-004B,freebuff,orchestrate/freebuff/PILOT-004-tests,N/A,synthetic,PLANNED_ON_HOLD,,,aria,
