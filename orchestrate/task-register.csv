@@ -6,3 +6,4 @@ PILOT-004A,freemilk,orchestrate/freemilk/PILOT-004-implementation,N/A,synthetic,
 PILOT-004B,freebuff,orchestrate/freebuff/PILOT-004-tests,N/A,synthetic,PLANNED_ON_HOLD,,,aria,
 PILOT-005,genspark,orchestrate/genspark/PILOT-005,N/A,synthetic,VERIFIED_CONNECTIVITY_ONLY,,exact one-file payload verified; no code test,aria,2026-12-24
 PILOT-006,hark,orchestrate/hark/PILOT-006,N/A,synthetic,VERIFIED_CONNECTIVITY_ONLY,,exact one-file payload verified; no code test,aria,2026-12-24
+PILOT-007,claude,orchestrate/hark/PILOT-006,N/A,synthetic-read-only,VERIFIED_READ_ONLY,,exact payload and screenshot matched; no write or code test,aria,2026-12-24
